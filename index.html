@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Tela de Login</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="assets/logologin.jpg" alt="Logo">
+        </div>
+        <div class="telaLogin">
+            <h1>Bem-vindo!</h1>
+            <h3>Faça login para continuar</h3>
+            <form class="form">
+                <p>Usuário</p>
+                <input id="inputUsuario" type="text" placeholder="Usuário" required>
+                <p>Senha</p>
+                <input id="inputSenha" type="password" placeholder="Senha" required>
+                <button id="btnentrar" type="submit">Entrar</button>
+
+                <div class="opcoesLogin">
+                    <div class="lembrar">
+                        <input id="checkboxLembrar" type="checkbox">
+                        <label for="checkboxLembrar">Lembrar-me</label>
+                    </div>
+                    <a href="#">Esqueceu sua senha?</a>
+            </form>
+        </div>
+        <div class="registro">
+            <p>Não tem uma conta? <a href="#">Registre-se</a></p>
+        </div>
+        <div class="loginSocial">
+
+            <a href="https://accounts.google.com" target="_blank">
+                <img src="assets/google-logo.jpg" alt="Login com Google">
+            </a>
+
+            <a href="https://github.com/login" target="_blank">
+                <img src="assets/github-logo.png" alt="Login com GitHub">
+            </a>
+
+            <a href="https://www.linkedin.com/login" target="_blank">
+                <img src="assets/linkedin-logo.avif" alt="Login com LinkedIn">
+            </a>
+
+        </div>
+    </div>
+    </div>
+</body>
+<script src="js/script.js"></script>
+
+</html>
